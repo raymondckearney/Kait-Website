@@ -29,6 +29,14 @@
   opacity: 0.6;
 }
 
+.insuranceNote {
+  font-size: 13.5px;
+  line-height: 1.5;
+  opacity: 0.6;
+  max-width: 300px;
+  margin: 0;
+}
+
 .columns {
   display: flex;
   gap: 52px;

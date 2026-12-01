@@ -18,6 +18,9 @@ export default function Footer() {
             <span className={styles.tagline}>Child &amp; Family Psychologist</span>
             <span className={styles.tagline}>New York State License #028696</span>
           </div>
+          <p className={styles.insuranceNote}>
+            Out-of-network provider. Superbills available for insurance reimbursement.
+          </p>
         </div>
 
         <div className={styles.columns}>
