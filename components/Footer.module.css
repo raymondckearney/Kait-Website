@@ -18,6 +18,12 @@
   gap: 16px;
 }
 
+.taglineGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
 .tagline {
   font-size: 13.5px;
   opacity: 0.6;

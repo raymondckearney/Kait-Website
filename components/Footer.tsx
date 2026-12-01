@@ -14,7 +14,10 @@ export default function Footer() {
       <div className={`container ${styles.top}`}>
         <div className={styles.brandCol}>
           <BlockWordmark size="sm" />
-          <span className={styles.tagline}>Child &amp; Family Psychologist</span>
+          <div className={styles.taglineGroup}>
+            <span className={styles.tagline}>Child &amp; Family Psychologist</span>
+            <span className={styles.tagline}>New York State License #028696</span>
+          </div>
         </div>
 
         <div className={styles.columns}>
